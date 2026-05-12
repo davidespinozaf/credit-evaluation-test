@@ -2,13 +2,13 @@
 POST http://localhost:8080/v1/credit-evaluations
 Content-Type: application/json
 
-{"cedula":"0102030405","monto":10000,"plazoAnios":3,"salario":1500}
+{"cedula":"0104426879","monto":10000,"plazoAnios":3,"salario":1500}
 
 ### Listar evaluaciones
 GET http://localhost:8080/v1/credit-evaluations
 
 ### Score
-GET http://localhost:8081/v1/risks/0102030405/score
+GET http://localhost:8081/v1/risks/0104426879/score
 
 ### Deudas
-GET http://localhost:8081/v1/risks/0102030405/debts
+GET http://localhost:8081/v1/risks/0104426879/debts

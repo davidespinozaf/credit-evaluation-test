@@ -92,7 +92,7 @@ GET /v1/credit-evaluations/{id}
 
 ```json
 {
-  "cedula": "0102030405",
+  "cedula": "0104426879",
   "monto": 10000,
   "plazoAnios": 3,
   "salario": 1500
